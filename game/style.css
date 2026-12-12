@@ -1,0 +1,28 @@
+/* Lantern of the Sunken Vaults: page shell around the 1280x720 canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; min-height: 100%; }
+body {
+  background: #070b14 radial-gradient(1100px 620px at 50% 38%, #16233d 0%, #070b14 68%);
+  color: #e8ddc0;
+  font-family: Georgia, "Times New Roman", serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  overflow: hidden;
+}
+#stage { position: relative; line-height: 0; }
+#board {
+  width: min(100vw, calc(100vh * 16 / 9));
+  height: auto;
+  aspect-ratio: 16 / 9;
+  display: block;
+  border-radius: 10px;
+  box-shadow: 0 24px 80px rgba(0, 0, 0, 0.75), 0 0 0 1px rgba(232, 197, 116, 0.25);
+  cursor: pointer;
+  touch-action: manipulation;
+  user-select: none;
+  -webkit-user-select: none;
+}
+#fallback { display: none; line-height: 1.4; text-align: center; }
+noscript + #fallback { display: block; }
